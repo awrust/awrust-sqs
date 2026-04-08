@@ -1,0 +1,7 @@
+[package]
+name = "awrust-sqs-server"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+awrust-sqs-domain = { path = "../awrust-sqs-domain" }
